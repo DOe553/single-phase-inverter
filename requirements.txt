@@ -1,0 +1,3 @@
+numpy>=1.24
+pigpio>=1.78
+matplotlib>=3.7   # optional: used by --plot in simulation mode
